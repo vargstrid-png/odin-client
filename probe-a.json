@@ -1,8 +1,0 @@
-{
-  "client_id": "https://vargstrid-png.github.io/odin-client/probe-a.json",
-  "client_name": "ODIN",
-  "redirect_uris": ["https://odin-core.tailbd8706.ts.net:9443/strengthlog/callback", "https://odin-core.tailbd8706.ts.net/strengthlog/callback", "http://127.0.0.1:8765/callback", "http://localhost:8765/callback", "https://vargstrid-png.github.io/odin-client/callback.html"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
-  "token_endpoint_auth_method": "none"
-}
