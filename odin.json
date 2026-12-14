@@ -1,0 +1,8 @@
+{
+  "client_id": "https://vargstrid-png.github.io/odin-client/odin.json",
+  "client_name": "ODIN",
+  "redirect_uris": ["https://vargstrid-png.github.io/odin-client/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
